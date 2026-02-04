@@ -7,6 +7,7 @@ const initialState = {
     status:0,
 };
 
+
 const studentSlice = createSlice({
     name: "Student",
     initialState,
